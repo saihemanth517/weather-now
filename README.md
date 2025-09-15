@@ -1,12 +1,75 @@
-# React + Vite
+# Weather Now 🌤️
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple **React + Vite + Bootstrap** frontend application that shows the **current weather** for any city.  
+This project uses the **Open-Meteo API** (free, no API key required) for live weather data.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Demo
+[Deployed App Link](YOUR_DEPLOYED_APP_LINK_HERE)  
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Features
+- Search for any city to get current weather.
+- Displays:
+  - Temperature (°C)
+  - Wind speed
+  - City and country
+  - Weather code
+- Fully frontend, no backend required.
+- Responsive UI built with **Bootstrap**.
+
+---
+
+## Technologies Used
+- React (Vite)
+- Bootstrap 5
+- Open-Meteo API (free)
+- JavaScript (ES6+)
+
+---
+
+## Installation / Running Locally
+1. Clone the repository:  
+```bash
+git clone https://github.com/YOUR_USERNAME/weather-now.git
+Navigate to the project folder:
+
+bash
+Copy code
+cd weather-now
+Install dependencies:
+
+bash
+Copy code
+npm install
+Start the development server:
+
+bash
+Copy code
+npm run dev
+Open your browser and visit:
+
+arduino
+Copy code
+http://localhost:5173
+Project Structure
+csharp
+Copy code
+weather-now/
+│
+├── public/
+│
+├── src/
+│   ├── App.jsx       # Main React component
+│   └── main.jsx      # Entry point
+│
+├── package.json
+└── README.md
+Notes
+This project is frontend-only, no API key is required.
+
+The weather API used: Open-Meteo API.
+
+You can deploy this project on Netlify, Vercel, or CodeSandbox easily.
